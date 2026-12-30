@@ -33,7 +33,7 @@ gaussian-processing/
 |   └── ...
 |
 ├── notebooks/ 
-|   └── test.ipynb # specified tasks
+|   └── tasks.ipynb # specified tasks
 |
 ├── src/
 |   └── gaussian_processing/ # package
