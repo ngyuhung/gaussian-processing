@@ -1,0 +1,12 @@
+name: chem
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - rdkit

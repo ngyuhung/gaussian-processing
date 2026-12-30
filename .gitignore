@@ -1,0 +1,6 @@
+data/
+.vscode/
+*.egg-info/
+__pycache__/
+3Dplot.ipynb
+plot_and_fit.ipynb

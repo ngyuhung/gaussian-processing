@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaussian-processing"
+version = "0.1.0"
+description = "Data processing of Gaussian output files, potential energy surface plotting and vibrational mode analysis."
+requires-python = ">=3.10"
+
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "rdkit",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
